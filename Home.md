@@ -5,3 +5,5 @@
 Chrome でしか動作しません。
 - りんご
 -すいか
+
+[リンク](https://github.com/yakan-007/assessment/wiki/result)
